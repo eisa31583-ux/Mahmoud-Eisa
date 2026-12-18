@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title> STORE </title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <span class="logo">STORE🛍️</span>
+  <input class="search" id="search" type="search" placeholder="ابحث عن منتج...">
+  <div class="cart-wrap" id="cartWrap">
+    <button class="icon-btn" id="openCart" aria-label="السلة">🛒 السلة <span class="badge" id="count">0</span></button>
+    <div class="cart-menu" id="drawer" aria-label="سلة المشتريات">
+      <div class="items" id="items"></div>
+      <div class="foot">
+        <div class="msg" id="msg">تم تأكيد طلبك بنجاح ✅ شكراً لك!</div>
+        <div class="total"><span>الإجمالي</span><span id="total">0 ج.م</span></div>
+        <button class="btn" id="checkout">إتمام الطلب</button>
+        <button class="chip" id="clear">إفراغ السلة</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Welcame to my store</h1>
+    <p>أحسن المنتجات بأحسن الأسعار، ضيف اللي يعجبك للسلة وكمّل طلبك.</p>
+  </section>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
